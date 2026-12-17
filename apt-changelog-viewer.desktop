@@ -5,6 +5,6 @@ Name[sv]=APT Changelog Viewer
 Comment=Browse installed package changelogs and security references
 Comment[sv]=Visa ändringsloggar och säkerhetsreferenser för installerade paket
 Exec=apt-changelog-viewer
-Icon=applications-other-symbolic
+Icon=io.github.yeager.AptChangelogViewer
 Terminal=false
 Categories=Development;

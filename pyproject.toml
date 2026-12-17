@@ -16,3 +16,7 @@ apt-changelog-viewer = "apt_changelog_viewer.main:main"
 
 [tool.setuptools.packages.find]
 where = ["src"]
+
+[tool.setuptools.data-files]
+"share/icons/hicolor/scalable/apps" = ["data/icons/apt-changelog-viewer.svg", "data/icons/io.github.yeager.AptChangelogViewer.svg"]
+"share/applications" = ["apt-changelog-viewer.desktop"]
